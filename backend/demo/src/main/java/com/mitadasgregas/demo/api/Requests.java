@@ -3,7 +3,7 @@ package com.mitadasgregas.demo.api;
 import java.time.LocalDate;
 import java.util.List;
 
-/** HTTP input contracts. Domain rules are checked by MythologyService. */
+/** HTTP input contracts. Domain rules are checked by MongoMythologyService. */
 public final class Requests {
     private Requests() {}
 

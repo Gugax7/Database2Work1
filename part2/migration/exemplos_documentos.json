@@ -1,0 +1,195 @@
+{
+  "seres": {
+    "_id": 1,
+    "nome": "Zeus",
+    "categoria": "Deus",
+    "estadoVital": "Imortal",
+    "alinhamento": "Neutro",
+    "atributos": {
+      "reino": "Olimpo",
+      "dominioDivino": "Céus e Trovões",
+      "epiteto": "Pai dos Deuses",
+      "simbolo": "Raio"
+    },
+    "heroi": null,
+    "vilao": null,
+    "poderes": [
+      {
+        "id": 1,
+        "nome": "Raio Divino",
+        "intensidade": 10,
+        "origem": "Divina",
+        "nivelDominio": 10,
+        "tipos": [
+          "Elemental",
+          "Ofensivo"
+        ]
+      }
+    ],
+    "maldicoes": [],
+    "metamorfoses": [
+      {
+        "formaAssumida": "Touro branco",
+        "motivo": "Raptar Europa",
+        "reversivel": true,
+        "contextoMitico": "Travessia do mar de Tiro até Creta",
+        "id": 1
+      },
+      {
+        "formaAssumida": "Cisne",
+        "motivo": "Aproximar-se de Leda",
+        "reversivel": true,
+        "contextoMitico": "Origem de Helena e Pólux",
+        "id": 2
+      },
+      {
+        "formaAssumida": "Chuva de ouro",
+        "motivo": "Alcançar a princesa na torre",
+        "reversivel": true,
+        "contextoMitico": "Concepção de Perseu em Argos",
+        "id": 3
+      },
+      {
+        "formaAssumida": "Águia",
+        "motivo": "Levar Ganimedes ao Olimpo",
+        "reversivel": true,
+        "contextoMitico": "Escolha do copeiro dos deuses",
+        "id": 4
+      },
+      {
+        "formaAssumida": "Sátiro",
+        "motivo": "Aproximar-se de Antíope",
+        "reversivel": true,
+        "contextoMitico": "Origem dos gêmeos tebanos",
+        "id": 5
+      }
+    ],
+    "aventuras": [],
+    "batalhas": []
+  },
+  "aventuras": {
+    "_id": 1,
+    "nome": "Os 12 Trabalhos",
+    "anoInicio": -1250,
+    "objetivo": "Expiação dos crimes de Hércules",
+    "status": "Concluida",
+    "duracao": "12 anos",
+    "localId": 3,
+    "local": {
+      "id": 3,
+      "nome": "Esparta",
+      "regiaoGeografica": "Peloponeso",
+      "tipo": "Cidade-Estado",
+      "deusPertencente": "Ártemis"
+    },
+    "participantes": [
+      {
+        "serId": 7,
+        "nome": "Hércules",
+        "categoria": "Semideus",
+        "morreu": false
+      }
+    ],
+    "batalhas": [
+      {
+        "id": 3,
+        "nome": "Duelo contra a Hidra",
+        "resultado": "Vitória de Hércules",
+        "dataInicio": "1250-03-10",
+        "dataFim": "1250-03-12",
+        "participantes": [
+          {
+            "serId": 7,
+            "nome": "Hércules"
+          }
+        ]
+      }
+    ],
+    "profecias": [
+      {
+        "id": 5,
+        "descricao": "O semideus morrerá pelas vestes do centauro",
+        "estado": "Cumprida",
+        "oraculoId": 1,
+        "oraculo": "Oráculo de Delfos"
+      }
+    ]
+  },
+  "artefatos": {
+    "_id": 1,
+    "nome": "Raio Mestre",
+    "materialId": 1,
+    "material": {
+      "id": 1,
+      "nome": "Bronze Celestial",
+      "origemMitica": "Mágia Olimpiciana",
+      "dureza": 9,
+      "caracteristicaEspecial": "Dano amplificado em monstros e imortais"
+    },
+    "poderEspecial": "Destruição total por trovão",
+    "amaldiçoado": false,
+    "tipos": [
+      "Arma Divina"
+    ],
+    "forjas": [
+      {
+        "id": 1,
+        "materialId": 1,
+        "material": "Bronze Celestial",
+        "forjadorId": 18,
+        "forjador": "Hefesto"
+      }
+    ]
+  },
+  "locais": {
+    "_id": 1,
+    "nome": "Monte Olimpo",
+    "regiaoGeografica": "Tessália",
+    "deusPertencente": "Hera",
+    "tipo": "Montanha Sagrada"
+  },
+  "poderes": {
+    "_id": 1,
+    "nome": "Raio Divino",
+    "intensidade": 10,
+    "origem": "Divina",
+    "tipos": [
+      "Elemental",
+      "Ofensivo"
+    ]
+  },
+  "maldicoes": {
+    "_id": 1,
+    "nome": "Toque de Midas",
+    "severidade": "Moderada",
+    "deusQueLancou": "Dionísio",
+    "condicaoEncerramento": "Lavar-se no rio Pactolo"
+  },
+  "materiais": {
+    "_id": 1,
+    "nome": "Bronze Celestial",
+    "origemMitica": "Mágia Olimpiciana",
+    "dureza": 9,
+    "caracteristicaEspecial": "Dano amplificado em monstros e imortais"
+  },
+  "oraculos": {
+    "_id": 1,
+    "nome": "Oráculo de Delfos",
+    "localizacao": "Fócida",
+    "metodoConsulta": "Transe da Pitonisa sobre vapores"
+  },
+  "profecias": {
+    "_id": 1,
+    "oraculoId": 1,
+    "oraculo": {
+      "id": 1,
+      "nome": "Oráculo de Delfos",
+      "metodoConsulta": "Transe da Pitonisa sobre vapores"
+    },
+    "dataEnunciado": "0500-01-10",
+    "descricaoCurta": "O filho de Édipo matará o pai e casará com a mãe",
+    "estado": "Cumprida",
+    "seres": [],
+    "aventuras": []
+  }
+}
