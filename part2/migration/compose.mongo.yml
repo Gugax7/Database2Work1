@@ -1,0 +1,17 @@
+services:
+  mongodb-part2:
+    image: mongo:8
+    container_name: mythos-mongodb-part2
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:?Set MONGO_INITDB_ROOT_USERNAME in .env}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:?Set MONGO_INITDB_ROOT_PASSWORD in .env}
+      MONGO_INITDB_DATABASE: mythos_part2
+    ports:
+      - "127.0.0.1:27018:27017"
+    volumes:
+      - mythos_mongodb_part2_data:/data/db
+      - ./mongo-init.js:/docker-entrypoint-initdb.d/01-schema.js:ro
+
+volumes:
+  mythos_mongodb_part2_data:
